@@ -6,6 +6,7 @@ import { executeCliCommand } from '../utils/cli.js';
 import { withValidation } from '../utils/validation.js';
 import {
   lockSchema,
+  unlockSchema,
   syncSchema,
   statusSchema,
   listSchema,
@@ -62,6 +63,15 @@ export const handleLock = withValidation(lockSchema, async () => {
   const response = await executeCliCommand('lock', []);
   return toMcpFormat(response);
 });
+
+export const handleUnlock = withValidation(
+  unlockSchema,
+  async (validatedArgs) => {
+    const { password } = validatedArgs;
+    const response = await executeCliCommand('unlock', [password, '--raw']);
+    return toMcpFormat(response);
+  },
+);
 
 export const handleSync = withValidation(syncSchema, async () => {
   const response = await executeCliCommand('sync', []);

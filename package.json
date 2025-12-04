@@ -1,13 +1,16 @@
 {
   "type": "module",
-  "name": "@bitwarden/mcp-server",
+  "name": "@namastexlabs/vault-mcp",
   "version": "2025.10.4",
-  "description": "Bitwarden MCP Server",
+  "description": "Bitwarden/Vaultwarden MCP Server with automatic session management (fork of @bitwarden/mcp-server)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bitwarden/mcp-server.git"
+    "url": "git+https://github.com/namastexlabs/vault-mcp.git"
   },
-  "author": "Bitwarden Inc. <hello@bitwarden.com> (https://bitwarden.com)",
+  "author": "NamastexLabs",
+  "contributors": [
+    "Bitwarden Inc. <hello@bitwarden.com> (https://bitwarden.com)"
+  ],
   "license": "SEE LICENSE IN LICENSE.txt",
   "bugs": {
     "url": "https://github.com/bitwarden/mcp-server/issues"
